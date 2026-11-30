@@ -1,12 +1,12 @@
-# Hi, I'm Pippa! 👋
+# Hi, I'm Pippa! ✿
 
 🎓 **University of Glasgow graduate** in Computer Science, with a 2:1 overall and an A2 (90%+) for my dissertation.
 
 ### Highlights
-- 📝 **Dissertation:** awarded an A2 (90%+)
+- 📕 **Dissertation:** awarded an A2 (90%+)
 - 🗣️ **Class Representative:** represented my cohort for two years
 - 💻 **Committee member:** Glasgow University Tech Society
-- 🏊 **Committee member:** Glasgow University Open Water Swimming Society
+- 🌊 **Committee member:** Glasgow University Open Water Swimming Society
 ---
 
 ## 👨‍💻 Software Projects:
@@ -44,6 +44,6 @@ My first time using GitHub, an introduction through the university about version
 
 ---
 
-## 📫 Contact Me
+## 📞 Contact Me
 
 - Email: [phillippa.hamilton@gmail.com](phillippa.hamilton@gmail.com)
