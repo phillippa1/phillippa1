@@ -1,4 +1,4 @@
-# Hi, I'm Pippa! ✿
+# ✿ Hi, I'm Pippa! ✿
 
 🎓 **University of Glasgow graduate** in Computer Science, with a 2:1 overall and an A2 (90%+) for my dissertation.
 
