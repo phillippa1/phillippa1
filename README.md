@@ -1,10 +1,12 @@
 # Hi, I'm Pippa! 👋
 
-I'm the class represetative of my fourth-year computer science class at the University of Glasgow.\
-Committees: Glasgow University Tech Society, Glasgow University Open Water Swimming Society.\
-Connect with me: [GitHub](https://github.com/phillippa1) | [LinkedIn](https://www.linkedin.com/in/phillippa-hamilton)
+🎓 **University of Glasgow graduate** in Computer Science, with a 2:1 overall and an A2 (90%+) for my dissertation.
 
-
+### Highlights
+- 📝 **Dissertation:** awarded an A2 (90%+)
+- 🗣️ **Class Representative:** represented my cohort for two years
+- 💻 **Committee member:** Glasgow University Tech Society
+- 🏊 **Committee member:** Glasgow University Open Water Swimming Society
 ---
 
 ## 👨‍💻 Software Projects:
